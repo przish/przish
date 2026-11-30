@@ -65,7 +65,7 @@
 
   <!-- Header -->
   <text class="title" x="22" y="30">@przish · Engineering Activity</text>
-  <text class="subtitle" x="22" y="47">Last 12 months · Updated Nov 29, 2026</text>
+  <text class="subtitle" x="22" y="47">Last 12 months · Updated Nov 30, 2026</text>
 
   <!-- Top-Right KPIs -->
   <g transform="translate(415, 16)">
@@ -209,6 +209,7 @@
     <polygon class="lvl-0-top" points="458.8,155.7 465.0,155.7 467.0,159.9 460.8,159.9" />
     <polygon class="lvl-0-top" points="467.6,155.7 473.8,155.7 475.8,159.9 469.6,159.9" />
     <polygon class="lvl-0-top" points="476.4,155.7 482.6,155.7 484.6,159.9 478.4,159.9" />
+    <polygon class="lvl-0-top" points="485.2,155.7 491.4,155.7 493.4,159.9 487.2,159.9" />
     <polygon class="lvl-0-top" points="38.8,173.2 45.0,173.2 47.0,177.4 40.8,177.4" />
     <polygon class="lvl-0-top" points="47.6,173.2 53.8,173.2 55.8,177.4 49.6,177.4" />
     <polygon class="lvl-0-top" points="56.4,173.2 62.6,173.2 64.6,177.4 58.4,177.4" />
